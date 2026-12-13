@@ -2,21 +2,22 @@
 
 # Rehearsal · 리허설
 
-### 중요한 순간 전, 한 번 더 리허설.
+**내 자기소개서와 발표 자료로 질문을 받고, 답변을 검토한 뒤 같은 질문에 다시 도전합니다.**
 
-**내 자료로 질문받고, 직접 답하고, 근거가 있는 피드백으로 다시 연습합니다.**
+![Next.js](https://img.shields.io/badge/Next.js-263951?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-2254A3?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-146858?style=flat-square) ![MediaPipe](https://img.shields.io/badge/MediaPipe-65439D?style=flat-square)
 
-자기소개서 기반 AI 면접 · 발표 중 반박 질문 · 말하기와 시선·자세 코칭
-
-![Next.js](https://img.shields.io/badge/Next.js-16-202735?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-19-2457DF?logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-Text_%2B_Realtime-16704B)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-On_device-815A12)
-
-[체험 순서](#try) · [주요 기능](#features) · [화면](#screens) · [실행 방법](#setup) · [구조](#architecture) · [검증](#verification)
+[데모 체험](#try) · [화면](#screens) · [로컬 실행](#setup) · [설계](#architecture) · [검증](#verification)
 
 </div>
+
+## 기술 스택
+
+| 영역 | 기술 | 역할 |
+| :--- | :--- | :--- |
+| 연습 화면 | Next.js · React · TypeScript | 면접·발표 세션과 피드백 리포트 |
+| 질문과 대화 | OpenAI · Realtime | 자료 기반 질문, 후속 질문과 음성 대화 |
+| 카메라 | MediaPipe | 선택한 경우 기기에서 시선·자세 관찰 |
+| 문서 처리 | Mammoth · pdf-parse | 자기소개서와 발표 자료에서 텍스트 추출 |
 
 ![파란 면접 카드와 초록 발표 카드로 구분한 연습실 홈](docs/images/home.png)
 
